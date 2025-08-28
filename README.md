@@ -60,6 +60,4 @@
 
 <br clear="both">
 
-<img src="https://raw.githubusercontent.com/yioms/yioms/output/snake.svg" alt="Snake animation" />
-
 ###
